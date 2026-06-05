@@ -1,0 +1,181 @@
+product_id,product_name,brand,category,color,material,style_keywords,price,image_url
+X0001,Cotton Henley,Eloise Saint,tops,ivory,silk,relaxed;travel,90.00,https://images.styleos.app/ext/x0001.jpg
+X0002,Cropped Camisole,House of Aveline,tops,charcoal,silk,off-duty;edgy,475.00,https://images.styleos.app/ext/x0002.jpg
+X0003,Ribbed Henley,Theory of Linen,tops,beige,merino,heritage;timeless;dinner,545.00,https://images.styleos.app/ext/x0003.jpg
+X0004,Linen Cardigan Top,Marlowe & Crane,tops,black,cashmere,relaxed;everyday;street style;off-duty,140.00,https://images.styleos.app/ext/x0004.jpg
+X0005,Cashmere Cardigan Top,Maison Dovere,tops,white,wool,smart casual;essential;clean;everyday,150.00,https://images.styleos.app/ext/x0005.jpg
+X0006,Essential Boxy Sweater,Calier,tops,beige,silk,refined;clean girl;minimalist;brunch,240.00,https://images.styleos.app/ext/x0006.jpg
+X0007,Boxy Turtleneck,Maison Dovere,tops,camel,silk,refined;tailored;old money;office,560.00,https://images.styleos.app/ext/x0007.jpg
+X0008,Satin Blouse,Verdana Atelier,tops,camel,merino,luxe;refined;quiet luxury;office,515.00,https://images.styleos.app/ext/x0008.jpg
+X0009,Boxy Tunic,Lúm Collective,tops,beige,silk,minimalist;clean girl;smart casual,75.00,https://images.styleos.app/ext/x0009.jpg
+X0010,Poplin Shirt,Cassien Paris,tops,espresso,cotton,luxe;evening;sparkle;photoshoot,515.00,https://images.styleos.app/ext/x0010.jpg
+X0011,Merino Camisole,Calier,tops,beige,cashmere,tailored;luxe;quiet luxury;office,775.00,https://images.styleos.app/ext/x0011.jpg
+X0012,Cotton Blouse,Calier,tops,charcoal,cashmere,tailored;smart casual,135.00,https://images.styleos.app/ext/x0012.jpg
+X0013,Cotton Shirt,Sable & Stone,tops,indigo,merino,edgy;off-duty;effortless;everyday,305.00,https://images.styleos.app/ext/x0013.jpg
+X0014,Oversized Tank,Calier,tops,stone,viscose,smart casual;work;office,130.00,https://images.styleos.app/ext/x0014.jpg
+X0015,Soirée Cashmere Camisole,House of Aveline,tops,champagne gold,wool,sparkle;glam;photoshoot,305.00,https://images.styleos.app/ext/x0015.jpg
+X0016,Silk Shirt,Eloise Saint,tops,beige,cashmere,minimalist;smart casual;brunch,200.00,https://images.styleos.app/ext/x0016.jpg
+X0017,Linen Tunic,Maison Dovere,tops,stone,merino,clean;minimalist;smart casual;everyday,360.00,https://images.styleos.app/ext/x0017.jpg
+X0018,Cropped Wrap Top,Maison Dovere,tops,charcoal,satin,street style;off-duty,230.00,https://images.styleos.app/ext/x0018.jpg
+X0019,Off-Duty Poplin Polo,Marlowe & Crane,tops,indigo,cashmere,off-duty;effortless;photoshoot,320.00,https://images.styleos.app/ext/x0019.jpg
+X0020,Soirée Cotton Turtleneck,Calier,tops,gold,satin,sparkle;statement;glam;photoshoot,240.00,https://images.styleos.app/ext/x0020.jpg
+X0021,Heritage Cropped Shirt,Verdana Atelier,tops,cream,cashmere,tailored;refined;classic,685.00,https://images.styleos.app/ext/x0021.jpg
+X0022,Draped Turtleneck,Calier,tops,champagne,silk,refined;timeless;office,400.00,https://images.styleos.app/ext/x0022.jpg
+X0023,Rosette Draped Tee,Calier,tops,blush,merino,pretty;feminine;romantic;wedding,190.00,https://images.styleos.app/ext/x0023.jpg
+X0024,Riviera Linen Blouse,Brixton Hale,tops,beige,linen,vacation;travel;relaxed,100.00,https://images.styleos.app/ext/x0024.jpg
+X0025,Draped Knit Top,Marlowe & Crane,tops,warm white,satin,relaxed;vacation;summer,170.00,https://images.styleos.app/ext/x0025.jpg
+X0026,Oversized Shirt,House of Aveline,tops,beige,viscose,edgy;relaxed;off-duty,395.00,https://images.styleos.app/ext/x0026.jpg
+X0027,Merino Tunic,Marlowe & Crane,tops,stone,cashmere,summer;vacation;travel,90.00,https://images.styleos.app/ext/x0027.jpg
+X0028,Cashmere Blouse,Norrland Studio,tops,black,viscose,off-duty;effortless;edgy,465.00,https://images.styleos.app/ext/x0028.jpg
+X0029,Soirée Poplin Turtleneck,Sable & Stone,tops,burgundy,merino,sparkle;glam;evening,370.00,https://images.styleos.app/ext/x0029.jpg
+X0030,Heritage Cashmere Turtleneck,Sable & Stone,tops,navy,viscose,tailored;classic,565.00,https://images.styleos.app/ext/x0030.jpg
+X0031,Cotton Polo,Calier,tops,beige,cotton,office;work;refined,285.00,https://images.styleos.app/ext/x0031.jpg
+X0032,Cashmere Tank,Norrland Studio,tops,cream,viscose,romantic;feminine;soft;date,270.00,https://images.styleos.app/ext/x0032.jpg
+X0033,Cropped Cardigan Top,Sable & Stone,tops,white,wool,minimalist;clean;smart casual,225.00,https://images.styleos.app/ext/x0033.jpg
+X0034,Street Cropped Henley,Cassien Paris,tops,indigo,cashmere,street style;edgy,350.00,https://images.styleos.app/ext/x0034.jpg
+X0035,Boardroom Cropped Tunic,Sable & Stone,tops,stone,viscose,work;refined;smart casual;office,180.00,https://images.styleos.app/ext/x0035.jpg
+X0036,Poplin Tunic,Maison Dovere,tops,burgundy,linen,clean girl;smart casual;brunch,195.00,https://images.styleos.app/ext/x0036.jpg
+X0037,Wool Pleated Skirt,Theory of Linen,bottoms,beige,linen,luxe;tailored;dinner,450.00,https://images.styleos.app/ext/x0037.jpg
+X0038,Straight Shorts,House of Aveline,bottoms,charcoal,viscose,edgy;everyday;off-duty,350.00,https://images.styleos.app/ext/x0038.jpg
+X0039,Linen Cargo Pants,Theory of Linen,bottoms,charcoal,linen,classic;heritage;office,680.00,https://images.styleos.app/ext/x0039.jpg
+X0040,High-Rise Cargo Pants,Lúm Collective,bottoms,charcoal,viscose,work;office,200.00,https://images.styleos.app/ext/x0040.jpg
+X0041,Boardroom High-Rise Culottes,Verdana Atelier,bottoms,beige,cotton,smart casual;tailored;office,190.00,https://images.styleos.app/ext/x0041.jpg
+X0042,Soirée Cropped Midi Skirt,Brixton Hale,bottoms,burgundy,linen,statement;evening;luxe;photoshoot,595.00,https://images.styleos.app/ext/x0042.jpg
+X0043,High-Rise Midi Skirt,Eloise Saint,bottoms,black,wool,evening;glam;statement;photoshoot,435.00,https://images.styleos.app/ext/x0043.jpg
+X0044,Wide-Leg Jeans,Theory of Linen,bottoms,blush,satin,effortless;off-duty,405.00,https://images.styleos.app/ext/x0044.jpg
+X0045,High-Rise Slip Skirt,Lúm Collective,bottoms,taupe,wool,edgy;off-duty;cool girl;photoshoot,135.00,https://images.styleos.app/ext/x0045.jpg
+X0046,Straight Tailored Pants,Sable & Stone,bottoms,sage,cotton,soft;romantic;pretty;wedding,215.00,https://images.styleos.app/ext/x0046.jpg
+X0047,Wide-Leg Culottes,Lúm Collective,bottoms,camel,leather,tailored;refined;dinner,505.00,https://images.styleos.app/ext/x0047.jpg
+X0048,Linen Cigarette Pants,House of Aveline,bottoms,espresso,leather,summer;relaxed,65.00,https://images.styleos.app/ext/x0048.jpg
+X0049,Wide-Leg Maxi Skirt,House of Aveline,bottoms,black,leather,edgy;off-duty;effortless;photoshoot,130.00,https://images.styleos.app/ext/x0049.jpg
+X0050,Linen Shorts,Norrland Studio,bottoms,stone,cotton,clean;minimalist;essential;smart casual,205.00,https://images.styleos.app/ext/x0050.jpg
+X0051,Essential Leather Maxi Skirt,Maison Dovere,bottoms,cream,denim,clean girl;minimalist;smart casual;office,265.00,https://images.styleos.app/ext/x0051.jpg
+X0052,Straight Trousers,Sable & Stone,bottoms,camel,denim,tailored;quiet luxury,540.00,https://images.styleos.app/ext/x0052.jpg
+X0053,Cropped Cigarette Pants,Brixton Hale,bottoms,cream,linen,vacation;summer,125.00,https://images.styleos.app/ext/x0053.jpg
+X0054,Soirée Relaxed Cargo Pants,House of Aveline,bottoms,black,denim,luxe;sparkle;photoshoot,215.00,https://images.styleos.app/ext/x0054.jpg
+X0055,Wide-Leg Slip Skirt,Norrland Studio,bottoms,champagne,linen,luxe;quiet luxury,775.00,https://images.styleos.app/ext/x0055.jpg
+X0056,Riviera Wide-Leg Cargo Pants,Verdana Atelier,bottoms,warm white,leather,vacation;summer,105.00,https://images.styleos.app/ext/x0056.jpg
+X0057,Essential Satin Cigarette Pants,House of Aveline,bottoms,beige,satin,refined;minimalist;smart casual;office,90.00,https://images.styleos.app/ext/x0057.jpg
+X0058,Relaxed Midi Skirt,Norrland Studio,bottoms,black,viscose,smart casual;minimalist;clean,125.00,https://images.styleos.app/ext/x0058.jpg
+X0059,Wool Cigarette Pants,Eloise Saint,bottoms,beige,linen,essential;minimalist;smart casual,90.00,https://images.styleos.app/ext/x0059.jpg
+X0060,Cropped Tailored Pants,Cassien Paris,bottoms,light wash,viscose,off-duty;relaxed;edgy,265.00,https://images.styleos.app/ext/x0060.jpg
+X0061,Relaxed Culottes,Verdana Atelier,bottoms,beige,linen,relaxed;summer;travel,145.00,https://images.styleos.app/ext/x0061.jpg
+X0062,Relaxed Shorts,Lúm Collective,bottoms,dusty rose,cotton,pretty;soft,180.00,https://images.styleos.app/ext/x0062.jpg
+X0063,Tailored Cargo Pants,Theory of Linen,bottoms,indigo,linen,relaxed;street style;off-duty;everyday,245.00,https://images.styleos.app/ext/x0063.jpg
+X0064,Straight Culottes,House of Aveline,bottoms,blush,linen,soft;pretty;wedding,265.00,https://images.styleos.app/ext/x0064.jpg
+X0065,High-Rise Wide-Leg Pants,Cassien Paris,bottoms,white,wool,crisp;refined;minimalist,245.00,https://images.styleos.app/ext/x0065.jpg
+X0066,Satin Wide-Leg Pants,Cassien Paris,bottoms,black,denim,office;work,290.00,https://images.styleos.app/ext/x0066.jpg
+X0067,Satin Midi Skirt,Eloise Saint,bottoms,black,linen,crisp;minimalist;refined;brunch,275.00,https://images.styleos.app/ext/x0067.jpg
+X0068,Heritage Wide-Leg Shorts,Calier,bottoms,charcoal,leather,classic;old money,415.00,https://images.styleos.app/ext/x0068.jpg
+X0069,Linen Jeans,Cassien Paris,bottoms,charcoal,linen,refined;timeless;old money;dinner,230.00,https://images.styleos.app/ext/x0069.jpg
+X0070,Linen Tailored Pants,Maison Dovere,bottoms,light wash,leather,everyday;relaxed;off-duty,365.00,https://images.styleos.app/ext/x0070.jpg
+X0071,Boardroom Floral Midi Dress,Theory of Linen,dresses,navy,linen,tailored;work,285.00,https://images.styleos.app/ext/x0071.jpg
+X0072,Signature Knit Tea Dress,Brixton Hale,dresses,espresso,satin,luxe;timeless;tailored,325.00,https://images.styleos.app/ext/x0072.jpg
+X0073,Knit Knit Dress,Eloise Saint,dresses,taupe,wool,refined;crisp;smart casual,100.00,https://images.styleos.app/ext/x0073.jpg
+X0074,Riviera Linen Column Dress,Norrland Studio,dresses,taupe,silk,relaxed;vacation;summer,275.00,https://images.styleos.app/ext/x0074.jpg
+X0075,Knit Tea Dress,Norrland Studio,dresses,beige,viscose,old money;heritage;tailored;office,545.00,https://images.styleos.app/ext/x0075.jpg
+X0076,Knit Cocktail Dress,Lúm Collective,dresses,beige,viscose,clean;smart casual;essential,325.00,https://images.styleos.app/ext/x0076.jpg
+X0077,Signature Satin Shirt Dress,Maison Dovere,dresses,light wash,wool,quiet luxury;tailored;luxe;office,760.00,https://images.styleos.app/ext/x0077.jpg
+X0078,Satin Cocktail Dress,House of Aveline,dresses,light wash,merino,street style;everyday;relaxed,100.00,https://images.styleos.app/ext/x0078.jpg
+X0079,Satin Column Dress,Brixton Hale,dresses,black,cotton,street style;edgy,170.00,https://images.styleos.app/ext/x0079.jpg
+X0080,Floral Maxi Dress,Calier,dresses,champagne gold,linen,sparkle;luxe,570.00,https://images.styleos.app/ext/x0080.jpg
+X0081,Knit Slip Dress,Verdana Atelier,dresses,warm white,wool,refined;crisp;clean girl;office,300.00,https://images.styleos.app/ext/x0081.jpg
+X0082,Boardroom Poplin Knit Dress,Marlowe & Crane,dresses,black,wool,tailored;refined;office,450.00,https://images.styleos.app/ext/x0082.jpg
+X0083,Pleated Wrap Dress,Theory of Linen,dresses,champagne gold,wool,statement;evening,525.00,https://images.styleos.app/ext/x0083.jpg
+X0084,Silk Column Dress,Lúm Collective,dresses,dusty rose,cotton,soft;romantic;brunch,130.00,https://images.styleos.app/ext/x0084.jpg
+X0085,Poplin Knit Dress,House of Aveline,dresses,black,sequin,essential;clean;everyday,205.00,https://images.styleos.app/ext/x0085.jpg
+X0086,Bias-Cut Knit Dress,Brixton Hale,dresses,charcoal,linen,old money;tailored;office,575.00,https://images.styleos.app/ext/x0086.jpg
+X0087,Floral Column Dress,Brixton Hale,dresses,charcoal,sequin,street style;off-duty;everyday,250.00,https://images.styleos.app/ext/x0087.jpg
+X0088,Linen Knit Dress,Sable & Stone,dresses,charcoal,linen,essential;clean;office,190.00,https://images.styleos.app/ext/x0088.jpg
+X0089,Sequined Midi Dress,Verdana Atelier,dresses,white,satin,minimalist;clean girl;crisp,95.00,https://images.styleos.app/ext/x0089.jpg
+X0090,Silk Cocktail Dress,Eloise Saint,dresses,blush,linen,soft;pretty;brunch,365.00,https://images.styleos.app/ext/x0090.jpg
+X0091,Boardroom Pleated Blazer Dress,Maison Dovere,dresses,charcoal,satin,smart casual;office;work,235.00,https://images.styleos.app/ext/x0091.jpg
+X0092,Silk Sundress,Norrland Studio,dresses,charcoal,silk,effortless;edgy;cool girl;everyday,105.00,https://images.styleos.app/ext/x0092.jpg
+X0093,Pleated Tea Dress,Maison Dovere,dresses,black,viscose,off-duty;edgy;everyday,130.00,https://images.styleos.app/ext/x0093.jpg
+X0094,Sequined Column Dress,Theory of Linen,dresses,beige,cotton,glam;statement;evening,250.00,https://images.styleos.app/ext/x0094.jpg
+X0095,Satin Sundress,Verdana Atelier,dresses,black,merino,off-duty;effortless;edgy,230.00,https://images.styleos.app/ext/x0095.jpg
+X0096,Riviera Pleated Slip Dress,Norrland Studio,dresses,beige,merino,vacation;travel;summer,260.00,https://images.styleos.app/ext/x0096.jpg
+X0097,Line Longline Trucker Jacket,Verdana Atelier,outerwear,beige,wool,essential;smart casual;clean;everyday,190.00,https://images.styleos.app/ext/x0097.jpg
+X0098,Tailored Quilted Jacket,Calier,outerwear,beige,satin,summer;vacation,150.00,https://images.styleos.app/ext/x0098.jpg
+X0099,Off-Duty Cropped Cape Coat,Theory of Linen,outerwear,light wash,cashmere,effortless;off-duty;edgy;everyday,275.00,https://images.styleos.app/ext/x0099.jpg
+X0100,Longline Overcoat,Norrland Studio,outerwear,beige,cotton,travel;vacation;relaxed,190.00,https://images.styleos.app/ext/x0100.jpg
+X0101,Tailored Field Jacket,Maison Dovere,outerwear,light wash,wool,off-duty;effortless,275.00,https://images.styleos.app/ext/x0101.jpg
+X0102,Essential Longline Quilted Jacket,Verdana Atelier,outerwear,cream,wool,clean girl;minimalist;brunch,335.00,https://images.styleos.app/ext/x0102.jpg
+X0103,Belted Quilted Jacket,Lúm Collective,outerwear,ivory,cotton,refined;tailored;office,415.00,https://images.styleos.app/ext/x0103.jpg
+X0104,Belted Field Jacket,Theory of Linen,outerwear,stone,cotton,office;smart casual,450.00,https://images.styleos.app/ext/x0104.jpg
+X0105,Denim Cardigan,Verdana Atelier,outerwear,cream,cashmere,heritage;classic;tailored,520.00,https://images.styleos.app/ext/x0105.jpg
+X0106,Belted Blazer,Cassien Paris,outerwear,black,denim,everyday;relaxed,190.00,https://images.styleos.app/ext/x0106.jpg
+X0107,Cropped Blazer,Maison Dovere,outerwear,charcoal,wool,everyday;edgy,360.00,https://images.styleos.app/ext/x0107.jpg
+X0108,Riviera Cropped Overcoat,Theory of Linen,outerwear,warm white,cotton,travel;vacation;relaxed,310.00,https://images.styleos.app/ext/x0108.jpg
+X0109,Oversized Trucker Jacket,Eloise Saint,outerwear,sage,satin,clean;minimalist;essential,295.00,https://images.styleos.app/ext/x0109.jpg
+X0110,Double-Breasted Field Jacket,Maison Dovere,outerwear,charcoal,cotton,office;smart casual;work,360.00,https://images.styleos.app/ext/x0110.jpg
+X0111,Line Longline Quilted Jacket,Lúm Collective,outerwear,white,denim,smart casual;minimalist;office,310.00,https://images.styleos.app/ext/x0111.jpg
+X0112,Oversized Bomber Jacket,Sable & Stone,outerwear,cream,cotton,minimalist;refined;clean girl;brunch,320.00,https://images.styleos.app/ext/x0112.jpg
+X0113,Cropped Overcoat,Cassien Paris,outerwear,ivory,wool,old money;tailored;timeless;office,350.00,https://images.styleos.app/ext/x0113.jpg
+X0114,Off-Duty Longline Blazer,Theory of Linen,outerwear,black,denim,edgy;off-duty;photoshoot,340.00,https://images.styleos.app/ext/x0114.jpg
+X0115,Denim Trench Coat,Lúm Collective,outerwear,camel,leather,luxe;quiet luxury;dinner,525.00,https://images.styleos.app/ext/x0115.jpg
+X0116,Denim Blazer,Sable & Stone,outerwear,charcoal,cashmere,tailored;smart casual;refined;office,380.00,https://images.styleos.app/ext/x0116.jpg
+X0117,Longline Wool Coat,Norrland Studio,outerwear,white,wool,luxe;sparkle;evening;photoshoot,320.00,https://images.styleos.app/ext/x0117.jpg
+X0118,Oversized Cardigan,Lúm Collective,outerwear,navy,wool,tailored;luxe;refined;office,390.00,https://images.styleos.app/ext/x0118.jpg
+X0119,Belted Cardigan,Cassien Paris,outerwear,beige,cashmere,timeless;quiet luxury;tailored;dinner,565.00,https://images.styleos.app/ext/x0119.jpg
+X0120,Boucle Overcoat,Marlowe & Crane,outerwear,warm white,denim,pretty;feminine;romantic;date,190.00,https://images.styleos.app/ext/x0120.jpg
+X0121,Strappy Mule Heels,Marlowe & Crane,shoes,indigo,satin,off-duty;effortless;photoshoot,465.00,https://images.styleos.app/ext/x0121.jpg
+X0122,Minimalist Ballet Flats,Brixton Hale,shoes,black,canvas,smart casual;tailored,210.00,https://images.styleos.app/ext/x0122.jpg
+X0123,Kitten-Heel Heeled Sandals,Sable & Stone,shoes,navy,canvas,refined;office,345.00,https://images.styleos.app/ext/x0123.jpg
+X0124,Strappy Derbies,House of Aveline,shoes,burgundy,suede,feminine;pretty;date,155.00,https://images.styleos.app/ext/x0124.jpg
+X0125,Square-Toe Slingbacks,Eloise Saint,shoes,black,suede,smart casual;clean;minimalist;office,100.00,https://images.styleos.app/ext/x0125.jpg
+X0126,Minimalist Slingbacks,Cassien Paris,shoes,indigo,satin,cool girl;off-duty;effortless;everyday,390.00,https://images.styleos.app/ext/x0126.jpg
+X0127,Boardroom Square-Toe Derbies,Maison Dovere,shoes,charcoal,satin,tailored;office;work,180.00,https://images.styleos.app/ext/x0127.jpg
+X0128,Rosette Square-Toe Ankle Boots,Norrland Studio,shoes,blush,leather,pretty;soft;wedding,315.00,https://images.styleos.app/ext/x0128.jpg
+X0129,Sculptural Slides,Verdana Atelier,shoes,gold,canvas,evening;sparkle,310.00,https://images.styleos.app/ext/x0129.jpg
+X0130,Square-Toe Derbies,Maison Dovere,shoes,beige,satin,relaxed;vacation;travel,260.00,https://images.styleos.app/ext/x0130.jpg
+X0131,Street Kitten-Heel Knee Boots,Eloise Saint,shoes,white,leather,edgy;everyday,370.00,https://images.styleos.app/ext/x0131.jpg
+X0132,Square-Toe Knee Boots,Norrland Studio,shoes,sage,canvas,old money;refined;classic;office,470.00,https://images.styleos.app/ext/x0132.jpg
+X0133,Chunky Ankle Boots,Calier,shoes,charcoal,leather,everyday;street style;relaxed;off-duty,380.00,https://images.styleos.app/ext/x0133.jpg
+X0134,Square-Toe Espadrilles,Maison Dovere,shoes,navy,canvas,old money;classic;heritage;dinner,315.00,https://images.styleos.app/ext/x0134.jpg
+X0135,Minimalist Heeled Sandals,Lúm Collective,shoes,beige,canvas,summer;relaxed,205.00,https://images.styleos.app/ext/x0135.jpg
+X0136,Rosette Pointed Leather Pumps,Theory of Linen,shoes,burgundy,satin,soft;pretty;wedding,225.00,https://images.styleos.app/ext/x0136.jpg
+X0137,Sculptural Ankle Boots,Marlowe & Crane,shoes,black,canvas,statement;glam;evening;photoshoot,390.00,https://images.styleos.app/ext/x0137.jpg
+X0138,Pointed Ankle Boots,Maison Dovere,shoes,black,suede,minimalist;refined;clean girl;smart casual,200.00,https://images.styleos.app/ext/x0138.jpg
+X0139,Signature Minimalist Knee Boots,Eloise Saint,shoes,beige,satin,quiet luxury;refined;timeless;dinner,615.00,https://images.styleos.app/ext/x0139.jpg
+X0140,Kitten-Heel Mule Heels,Lúm Collective,shoes,black,suede,refined;smart casual;clean girl,160.00,https://images.styleos.app/ext/x0140.jpg
+X0141,Sculptural Mule Heels,Brixton Hale,shoes,champagne,satin,travel;summer;relaxed,240.00,https://images.styleos.app/ext/x0141.jpg
+X0142,Platform Espadrilles,Verdana Atelier,shoes,cream,suede,smart casual;crisp;refined;office,330.00,https://images.styleos.app/ext/x0142.jpg
+X0143,Strappy Sneakers,House of Aveline,shoes,beige,suede,old money;refined;classic,675.00,https://images.styleos.app/ext/x0143.jpg
+X0144,Kitten-Heel Sneakers,Cassien Paris,shoes,beige,suede,smart casual;clean;minimalist;office,355.00,https://images.styleos.app/ext/x0144.jpg
+X0145,Quilted Evening Clutch,Brixton Hale,bags,white,canvas,clean;minimalist;smart casual;office,320.00,https://images.styleos.app/ext/x0145.jpg
+X0146,Essential Soft Tote Bag,House of Aveline,bags,stone,satin,refined;smart casual,250.00,https://images.styleos.app/ext/x0146.jpg
+X0147,Boxy Shoulder Bag,House of Aveline,bags,warm white,leather,crisp;smart casual;brunch,200.00,https://images.styleos.app/ext/x0147.jpg
+X0148,Boxy Hobo Bag,House of Aveline,bags,blush,canvas,romantic;feminine;wedding,195.00,https://images.styleos.app/ext/x0148.jpg
+X0149,Soft Shoulder Bag,Cassien Paris,bags,white,satin,clean;smart casual;essential,140.00,https://images.styleos.app/ext/x0149.jpg
+X0150,Slouchy Structured Satchel,Verdana Atelier,bags,blush,suede,effortless;cool girl;off-duty;photoshoot,430.00,https://images.styleos.app/ext/x0150.jpg
+X0151,Suede Drawstring Pouch,Calier,bags,black,suede,refined;work,265.00,https://images.styleos.app/ext/x0151.jpg
+X0152,Soirée Structured Mini Bag,Calier,bags,champagne,raffia,glam;sparkle;evening,425.00,https://images.styleos.app/ext/x0152.jpg
+X0153,Riviera Suede Drawstring Pouch,Marlowe & Crane,bags,cream,raffia,travel;vacation,200.00,https://images.styleos.app/ext/x0153.jpg
+X0154,Woven Bucket Bag,Calier,bags,white,raffia,everyday;street style;off-duty,195.00,https://images.styleos.app/ext/x0154.jpg
+X0155,Woven Crossbody Bag,Maison Dovere,bags,sage,leather,off-duty;relaxed;street style,300.00,https://images.styleos.app/ext/x0155.jpg
+X0156,Heritage Woven Hobo Bag,Marlowe & Crane,bags,beige,leather,timeless;old money;office,430.00,https://images.styleos.app/ext/x0156.jpg
+X0157,Slouchy Drawstring Pouch,House of Aveline,bags,black,leather,cool girl;off-duty,250.00,https://images.styleos.app/ext/x0157.jpg
+X0158,Boxy Crossbody Bag,Norrland Studio,bags,burgundy,suede,quiet luxury;refined;timeless,360.00,https://images.styleos.app/ext/x0158.jpg
+X0159,Slouchy Top-Handle Bag,Eloise Saint,bags,navy,raffia,office;work,355.00,https://images.styleos.app/ext/x0159.jpg
+X0160,Suede Crossbody Bag,Eloise Saint,bags,white,suede,pretty;romantic;wedding,255.00,https://images.styleos.app/ext/x0160.jpg
+X0161,Quilted Mini Bag,Eloise Saint,bags,champagne gold,leather,glam;evening,205.00,https://images.styleos.app/ext/x0161.jpg
+X0162,Signature Suede Mini Bag,House of Aveline,bags,camel,satin,tailored;refined,355.00,https://images.styleos.app/ext/x0162.jpg
+X0163,Cashmere Pearl Necklace,Marlowe & Crane,accessories,warm white,pearl,refined;smart casual;minimalist;brunch,270.00,https://images.styleos.app/ext/x0163.jpg
+X0164,Drop Stacked Rings,Lúm Collective,accessories,taupe,silk,tailored;luxe;refined;dinner,750.00,https://images.styleos.app/ext/x0164.jpg
+X0165,Slim Leather Belt,Marlowe & Crane,accessories,burgundy,pearl,glam;luxe;evening,615.00,https://images.styleos.app/ext/x0165.jpg
+X0166,Heritage Slim Hair Clip,Lúm Collective,accessories,cream,wool,heritage;refined,475.00,https://images.styleos.app/ext/x0166.jpg
+X0167,Off-Duty Sculptural Hoop Earrings,Norrland Studio,accessories,black,acetate,cool girl;effortless;edgy,300.00,https://images.styleos.app/ext/x0167.jpg
+X0168,Slim Silk Scarf,Norrland Studio,accessories,indigo,acetate,effortless;edgy;cool girl;off-duty,335.00,https://images.styleos.app/ext/x0168.jpg
+X0169,Boardroom Sculptural Pendant Necklace,Verdana Atelier,accessories,stone,wool,smart casual;work,400.00,https://images.styleos.app/ext/x0169.jpg
+X0170,Signature Gold Hair Clip,Lúm Collective,accessories,beige,silk,luxe;quiet luxury;refined,590.00,https://images.styleos.app/ext/x0170.jpg
+X0171,Line Sculptural Sunglasses,Theory of Linen,accessories,cream,gold,clean;smart casual;everyday,330.00,https://images.styleos.app/ext/x0171.jpg
+X0172,Slim Watch,Eloise Saint,accessories,black,gold,smart casual;minimalist;crisp,135.00,https://images.styleos.app/ext/x0172.jpg
+X0173,Line Cashmere Hoop Earrings,Theory of Linen,accessories,navy,silk,essential;minimalist;clean;office,250.00,https://images.styleos.app/ext/x0173.jpg
+X0174,Sculptural Pearl Necklace,Verdana Atelier,accessories,charcoal,pearl,edgy;street style;relaxed;off-duty,300.00,https://images.styleos.app/ext/x0174.jpg
+X0175,Boardroom Cashmere Silk Scarf,Verdana Atelier,accessories,beige,leather,work;refined,145.00,https://images.styleos.app/ext/x0175.jpg
+X0176,Rosette Twill Hoop Earrings,Eloise Saint,accessories,ivory,acetate,soft;feminine;brunch,315.00,https://images.styleos.app/ext/x0176.jpg
+X0177,Vintage Pearl Necklace,Norrland Studio,accessories,warm white,silk,travel;vacation;relaxed,95.00,https://images.styleos.app/ext/x0177.jpg
+X0178,Wide-Brim Sunglasses,Brixton Hale,accessories,warm white,gold,travel;vacation,245.00,https://images.styleos.app/ext/x0178.jpg
+X0179,Wide-Brim Beanie,Eloise Saint,accessories,navy,pearl,tailored;refined;classic,440.00,https://images.styleos.app/ext/x0179.jpg
+X0180,Drop Felt Hat,Calier,accessories,black,pearl,feminine;pretty;soft;wedding,305.00,https://images.styleos.app/ext/x0180.jpg
